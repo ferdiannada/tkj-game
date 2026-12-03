@@ -1,0 +1,44 @@
+@layer reset, base, components, utilities;
+
+:root {
+  /* Neutrals: bright sunlit school hardware laboratory */
+  --bg-lab: #F4F5F7;
+  --bg-surface: #FFFFFF;
+  --bg-tray: #E8ECF1;
+  --border-subtle: #CBD3DE;
+  --border-control: #526074;
+  --ink-primary: #111827;
+  --ink-secondary: #424D5E;
+
+  /* Core Color 1: SMK Al Azhar Sempu PCB Emerald */
+  --brand-emerald: #0F6B4A;
+  --brand-emerald-dark: #0A5037;
+  --brand-emerald-tint: #E3F3EC;
+
+  /* Core Color 2: Technical Steel Frame */
+  --steel-900: #1B2432;
+  --steel-800: #273447;
+  --steel-light: #F8FAFC;
+
+  /* Deliberate Accent: Copper / Safety Amber */
+  --accent-copper: #B45309;
+  --accent-copper-dark: #92400E;
+  --accent-amber-tint: #FEF3C7;
+
+  /* Semantic Status (paired with text + icon) */
+  --status-ok: #116944;
+  --status-ok-bg: #DCFCE7;
+  --status-err: #B91C1C;
+  --status-err-bg: #FEE2E2;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii & Spacing */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-stage: 0 12px 32px -12px rgba(17, 24, 39, 0.16);
+  --shadow-dialog: 0 24px 48px -12px rgba(17, 24, 39, 0.28);
+}
